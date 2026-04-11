@@ -1,4 +1,4 @@
-package com.instructions;
+package com.instruction;
 import com.runtime.Environment;
 
 public interface Instruction {

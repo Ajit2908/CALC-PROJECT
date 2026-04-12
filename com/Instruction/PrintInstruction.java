@@ -1,0 +1,24 @@
+package com.instruction;
+
+public class PrintInstruction implements Instruction {
+	private final Expression expression;
+	public PrintInstruction(Expression expression) {
+		if(expression == null) {
+			throw new RuntimeException("Expression cannot be null");
+		}
+		this.expression = expression;
+	}
+	@Override
+	public void execute(Environment env) {
+		Object value = expression.evaluate(env);
+		System.out.println(value);
+	}
+	
+	public Expression getExpression() {
+		return expression;
+	}
+	
+	public String toString() {
+		return "PrintInstruction(" + this.expression+ ")";
+	}
+}

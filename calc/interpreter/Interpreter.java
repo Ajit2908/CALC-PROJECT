@@ -1,10 +1,11 @@
-package com.interpreter;
+package calc.interpreter;
+
 
 import java.util.*;
-import com.Tokens.Tokenizer;
-import com.parser.Parser;
-import com.instructions.Instruction;
-import com.runtime.Environment;
+import calc.tokens.Tokenizer;
+import calc.parser.Parser;
+import calc.instruction.Instruction;
+import calc.runtime.Environment;
 
 public class Interpreter {
 	public void run(String sourceCode) {

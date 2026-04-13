@@ -1,4 +1,7 @@
-package com.instruction;
+package calc.instruction;
+
+import calc.parser.nodes.Expression;
+import calc.runtime.Environment;
 
 public class PrintInstruction implements Instruction {
 	private final Expression expression;

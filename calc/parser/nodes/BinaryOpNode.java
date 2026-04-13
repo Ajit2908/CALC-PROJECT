@@ -1,6 +1,8 @@
+package calc.parser.nodes;
 
-import com.runtime.*;
-import com.tokens.*;
+import calc.runtime.*;
+import calc.parser.nodes.Expression;
+import calc.tokens.*;
 
 public class BinaryOpNode implements Expression {
   private Expression left;

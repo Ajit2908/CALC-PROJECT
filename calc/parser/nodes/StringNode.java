@@ -1,4 +1,7 @@
-import com.runtime.*;
+package calc.parser.nodes;
+
+import calc.runtime.*;
+import calc.parser.nodes.Expression;
 
 public class StringNode implements Expression {
   private String value;

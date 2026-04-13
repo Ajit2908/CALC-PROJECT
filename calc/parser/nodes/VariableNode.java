@@ -1,5 +1,7 @@
+package calc.parser.nodes;
 
-import com.runtime.*;
+import calc.runtime.*;
+import calc.parser.nodes.Expression;
 
 public class VariableNode implements Expression {
   private final String varName;

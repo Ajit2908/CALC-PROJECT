@@ -1,4 +1,6 @@
-package com.instruction;
+package calc.instruction;
+import calc.runtime.Environment;
+import calc.parser.nodes.Expression;
 import java.util.*;
 
 public class IfInstruction implements Instruction {
@@ -24,7 +26,7 @@ public class IfInstruction implements Instruction {
 		}
 		boolean cond = (Boolean) result;
 		
-		if(cond == true) {
+		if(cond) {
 			for(Instruction instr: body) {
 				instr.execute(env);
 			}

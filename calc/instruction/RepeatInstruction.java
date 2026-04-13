@@ -1,7 +1,9 @@
-package com.instruction;
+package calc.instruction;
+import calc.parser.nodes.Expression;
+import calc.runtime.Environment;
 import java.util.*;
 
-public class RepeatInstruction implements Instruction{
+public class RepeatInstruction implements Instruction {
 	private final Expression count;
 	private final List<Instruction> body;
 	

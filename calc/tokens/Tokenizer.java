@@ -1,4 +1,4 @@
-package com.tokens;
+package calc.tokens;
 
 import java.util.ArrayList;
 import java.util.List;
